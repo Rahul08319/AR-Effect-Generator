@@ -1,0 +1,5 @@
+{
+  "name": "AR Effect Generator",
+  "description": "A tool to brainstorm and generate ideas and visual assets for AR effects using Gemini. Describe your concept, and the AI will provide a detailed plan and generate images for your assets.",
+  "requestFramePermissions": []
+}
